@@ -51,8 +51,9 @@ interface AdminContextType {
 const AdminContext = createContext<AdminContextType | undefined>(undefined);
 
 /* ── Default admin credentials (local-only auth) ── */
-const ADMIN_EMAIL = 'tejbhagat2001@gmail.com';
-const ADMIN_PASS = 'Tej@2001';
+// Updated per user request
+const ADMIN_EMAIL = 'yoginiawari@gmail.com';
+const ADMIN_PASS = 'Yogini@2002';
 
 export const AdminProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [products, setProducts] = useState<Product[]>(() => loadState('vidyut_products', initialProducts));
